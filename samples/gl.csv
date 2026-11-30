@@ -1,0 +1,37 @@
+Trans Date,Account,Counterparty,Memo,Ref,Check No,Debit,Credit,Running Balance
+2026-08-12,1010 Cash - Operating,Harbor Freight & Logistics,Check #1014 — Harbor Freight & Logistics (Uncashed 110 Days),CHK-1014,1014,,1680.00,173942.10
+2026-11-02,1010 Cash - Operating,Apex Industrial Supply,Customer Receipt — Apex Industrial Supply Inv #8810,CR-2026-401,,18450.00,,192392.10
+2026-11-03,1010 Cash - Operating,Prologis Warehouse,Warehouse Lease ACH — Prologis Nov 2026,AP-8801,,,11200.00,181192.10
+2026-11-03,1010 Cash - Operating,Grainger Industrial,Check #1162 — Grainger Industrial MRO Parts,CHK-1162,1162,,3140.00,178052.10
+2026-11-04,1010 Cash - Operating,Vanguard Aerospace,Customer Receipt — Vanguard Aerospace Inv #8824,CR-2026-405,,24600.00,,202652.10
+2026-11-05,1010 Cash - Operating,AWS Cloud,Cloud Hosting ACH — Amazon Web Services,AP-8812,,,2840.50,199811.60
+2026-11-06,1010 Cash - Operating,Redstone Medical,Customer Receipt — Redstone Medical Devices,CR-2026-409,,15920.00,,215731.60
+2026-11-06,1010 Cash - Operating,Ryder Fleet,Check #1165 — Ryder Fleet Preventive Maintenance,CHK-1165,1165,,2890.00,212841.60
+2026-11-07,1010 Cash - Operating,Gusto Payroll,Biweekly Payroll Disbursement — Gusto Run #21,PR-1107,,,38420.00,174421.60
+2026-11-09,1010 Cash - Operating,Bluewater Marine,Customer Receipt — Bluewater Marine Systems,CR-2026-412,,12750.00,,187171.60
+2026-11-10,1010 Cash - Operating,FedEx Freight,Freight Carrier ACH — FedEx Commercial,AP-8829,,,4680.25,182491.35
+2026-11-10,1010 Cash - Operating,Midstate Forklift,Check #1168 — Midstate Forklift Lease Payment,CHK-1168,1168,,4250.00,178241.35
+2026-11-11,1010 Cash - Operating,Ironclad Manufacturing,Customer Receipt — Ironclad Manufacturing Group,CR-2026-418,,21300.00,,199541.35
+2026-11-12,1010 Cash - Operating,Cigna Health,Employee Health Benefits — Cigna Group Nov,AP-8837,,,6490.00,193051.35
+2026-11-13,1010 Cash - Operating,Summit Distribution,Customer Receipt — Summit Distribution Partners,CR-2026-423,,16400.00,,209451.35
+2026-11-13,1010 Cash - Operating,Allied Pallet,Check #1171 — Allied Pallet & Crating Co,CHK-1171,1171,,1760.00,207691.35
+2026-11-15,1010 Cash - Operating,Beacon Medical Supply,Stripe Card Receipt — Beacon Medical Supply Inv #9101,STR-INV-9101,,5240.00,,212931.35
+2026-11-16,1010 Cash - Operating,Oracle NetSuite,ERP Subscription — Oracle NetSuite Q4,AP-8849,,,3950.00,208981.35
+2026-11-16,1010 Cash - Operating,Orion Biotech Labs,Stripe Card Receipt — Orion Biotech Labs Inv #9104,STR-INV-9104,,6180.00,,215161.35
+2026-11-16,1010 Cash - Operating,Harbor Robotics Inc,Stripe Card Receipt — Harbor Robotics Inc Inv #9108,STR-INV-9108,,3400.00,,218561.35
+2026-11-17,1010 Cash - Operating,Clearview Robotics,Customer Receipt — Clearview Robotics Corp,CR-2026-431,,19880.00,,238441.35
+2026-11-18,1010 Cash - Operating,Shopify Wholesale,Shopify Wholesale Order Batch #408 Settlement,SHP-408,,7940.00,,246381.35
+2026-11-18,1010 Cash - Operating,Northstar Legal Counsel LLP,"Check #1174 — Northstar Legal Counsel LLP (Booked $2,540)",CHK-1174,1174,,2540.00,243841.35
+2026-11-19,1010 Cash - Operating,Uline Packaging,Packaging Supplies ACH — Uline Corp,AP-8860,,,2190.40,241650.95
+2026-11-20,1010 Cash - Operating,Keystone Tooling,Customer Receipt — Keystone Precision Tooling,CR-2026-439,,13650.00,,255300.95
+2026-11-21,1010 Cash - Operating,Gusto Payroll,Biweekly Payroll Disbursement — Gusto Run #22,PR-1121,,,39110.00,216190.95
+2026-11-21,1010 Cash - Operating,Metro Safety,Check #1179 — Metro Safety & OSHA Compliance,CHK-1179,1179,,1530.00,214660.95
+2026-11-23,1010 Cash - Operating,Atlas Construction,Customer Receipt — Atlas Construction Supply Co,CR-2026-445,,22900.00,,237560.95
+2026-11-24,1010 Cash - Operating,Chubb Insurance,Commercial Liability Policy — Chubb Insurance,AP-8874,,,3275.00,234285.95
+2026-11-24,1010 Cash - Operating,Crown Equipment,Check #1182 — Crown Equipment Warehouse Service,CHK-1182,1182,,2620.00,231665.95
+2026-11-25,1010 Cash - Operating,Sterling Pharma,Customer Receipt — Sterling Pharma Packaging,CR-2026-452,,17420.00,,249085.95
+2026-11-26,1010 Cash - Operating,Summit Packaging Supply,Check #1188 — Summit Packaging Supply Co,CHK-1188,1188,,3420.00,245665.95
+2026-11-27,1010 Cash - Operating,AT&T Business,Business Fiber & Telecom — AT&T Mobility,AP-8890,,,1185.75,244480.20
+2026-11-29,1010 Cash - Operating,Horizon Retail Group,Lockbox Deposit — Horizon Retail Group Inv #9140,DEP-1129,,8450.00,,252930.20
+2026-11-29,1010 Cash - Operating,Pacific Utility Services,Check #1191 — Pacific Utility Services,CHK-1191,1191,,1195.00,251735.20
+2026-11-30,1010 Cash - Operating,Stripe Settlement Clearing,Stripe Daily Settlement — Nov 30 Online Orders,DEP-1130,,4180.20,,255915.40

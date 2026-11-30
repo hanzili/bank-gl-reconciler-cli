@@ -1,0 +1,38 @@
+{
+  "name": "bank-gl-reconciler-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for automated 3-pass Bank-to-GL cash reconciliation (Exact, Clearing-Lag Window, Many-to-One Stripe/Shopify subset-sum payouts), Divisible-by-9 transposition & slide-error diagnostics, $0.00 GAAP Adjusted Bank vs. Adjusted Book proof schedules, stale/escheatment check aging (>90d / >180d), and balanced QBO/Xero/NetSuite adjusting journal entries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "bank-gl-reconciler": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "bank-reconciliation",
+    "accounting",
+    "bookkeeping",
+    "general-ledger",
+    "month-end-close",
+    "quickbooks",
+    "xero",
+    "netsuite",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://bankrec.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/bank-gl-reconciler-cli.git"
+  }
+}

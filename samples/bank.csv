@@ -1,0 +1,35 @@
+Posting Date,Description,Reference,Check No,Amount,Running Balance
+2026-11-02,Check #1041 Paid — Cascade Steel Works (Prior Period O/S Check),CHK-1041,1041,-1200.00,176472.10
+2026-11-02,ACH Credit — Apex Industrial Supply Inv #8810,ACH-90211,,18450.00,194922.10
+2026-11-03,Check #1042 Paid — Westgate Freight Terminal (Prior Period O/S Check),CHK-1042,1042,-850.00,194072.10
+2026-11-03,ACH Debit — Prologis Warehouse Lease Nov 2026,ACH-90244,,-11200.00,182872.10
+2026-11-04,ACH Credit — Vanguard Aerospace Components,ACH-90289,,24600.00,207472.10
+2026-11-05,ACH Debit — AWS Cloud Infrastructure Hosting,ACH-90315,,-2840.50,204631.60
+2026-11-06,ACH Credit — Redstone Medical Devices LLC,ACH-90362,,15920.00,220551.60
+2026-11-06,Check #1162 Paid — Grainger Industrial Supply,CHK-1162,1162,-3140.00,217411.60
+2026-11-07,ACH Debit — Gusto Payroll Tax & Net Pay Run #21,PAY-1107,,-38420.00,178991.60
+2026-11-09,ACH Credit — Bluewater Marine Systems,ACH-90401,,12750.00,191741.60
+2026-11-10,ACH Debit — FedEx Freight Commercial Carrier,ACH-90445,,-4680.25,187061.35
+2026-11-10,Check #1165 Paid — Ryder Fleet Maintenance,CHK-1165,1165,-2890.00,184171.35
+2026-11-11,ACH Credit — Ironclad Manufacturing Group,ACH-90488,,21300.00,205471.35
+2026-11-12,ACH Debit — Cigna Group Health Benefits Nov,ACH-90512,,-6490.00,198981.35
+2026-11-13,ACH Credit — Summit Distribution Partners,ACH-90554,,16400.00,215381.35
+2026-11-13,Check #1168 Paid — Midstate Forklift Leasing,CHK-1168,1168,-4250.00,211131.35
+2026-11-16,ACH Debit — Oracle NetSuite ERP Quarterly Fee,ACH-90619,,-3950.00,207181.35
+2026-11-17,ACH Credit — Clearview Robotics Corp,ACH-90661,,19880.00,227061.35
+2026-11-17,Check #1171 Paid — Allied Pallet & Crating,CHK-1171,1171,-1760.00,225301.35
+2026-11-18,STRIPE TRANSFER PAYOUT BATCH #ST-9942 (3 Invoices Settled),STR-9942,,14820.00,240121.35
+2026-11-19,ACH Debit — Uline Industrial Packaging Supplies,ACH-90710,,-2190.40,237930.95
+2026-11-19,CHASE OUTGOING DOMESTIC WIRE TRANSFER FEE,FEE-1119,,-35.00,237895.95
+2026-11-20,ACH Credit — Keystone Precision Tooling,ACH-90744,,13650.00,251545.95
+2026-11-20,ACH Settlement — Shopify Wholesale Deposit #408,SHP-408,,7940.00,259485.95
+2026-11-20,Check #1174 Paid — Northstar Legal Counsel LLP,CHK-1174,1174,-2450.00,257035.95
+2026-11-21,ACH Debit — Gusto Payroll Tax & Net Pay Run #22,PAY-1121,,-39110.00,217925.95
+2026-11-23,ACH Credit — Atlas Construction Supply Co,ACH-90802,,22900.00,240825.95
+2026-11-24,ACH Debit — Chubb Commercial Liability Insurance,ACH-90831,,-3275.00,237550.95
+2026-11-24,NSF RETURNED CHECK #8821 — CRESTVIEW DISTRIBUTORS,NSF-8821,,-1450.00,236100.95
+2026-11-25,ACH Credit — Sterling Pharma Packaging,ACH-90877,,17420.00,253520.95
+2026-11-25,Check #1179 Paid — Metro Safety & Compliance,CHK-1179,1179,-1530.00,251990.95
+2026-11-27,ACH Debit — AT&T Business Fiber & Fleet Telecom,ACH-90915,,-1185.75,250805.20
+2026-11-28,Check #1182 Paid — Crown Equipment Service,CHK-1182,1182,-2620.00,248185.20
+2026-11-30,CHASE COMMERCIAL SWEEP INTEREST CREDIT NOV 2026,INT-1130,,214.80,248400.00
